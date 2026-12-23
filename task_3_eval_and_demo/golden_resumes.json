@@ -1,0 +1,74 @@
+[
+  {
+    "id": "r1",
+    "text": "3 yrs Python, FastAPI, Docker, Postgres",
+    "expected_skills": ["python", "fastapi", "docker", "postgresql"],
+    "baseline_pred": ["python", "fastapi", "docker"],
+    "improved_pred": ["python", "fastapi", "docker", "postgresql"],
+    "run1_score": 84,
+    "run2_score": 85
+  },
+  {
+    "id": "r2",
+    "text": "React, TypeScript, Next.js, Tailwind CSS",
+    "expected_skills": ["react", "typescript", "nextjs", "tailwindcss"],
+    "baseline_pred": ["react", "typescript", "nextjs"],
+    "improved_pred": ["react", "typescript", "nextjs", "tailwindcss"],
+    "run1_score": 78,
+    "run2_score": 78
+  },
+  {
+    "id": "r3",
+    "text": "PyTorch, NumPy, Pandas, Scikit-learn",
+    "expected_skills": ["pytorch", "numpy", "pandas", "scikit-learn"],
+    "baseline_pred": ["pytorch", "numpy", "pandas"],
+    "improved_pred": ["pytorch", "numpy", "pandas", "scikit-learn"],
+    "run1_score": 90,
+    "run2_score": 89
+  },
+  {
+    "id": "r4",
+    "text": "AWS EC2, S3, Terraform, K8s, CI/CD",
+    "expected_skills": ["aws", "terraform", "kubernetes", "ci/cd"],
+    "baseline_pred": ["aws", "terraform", "ci/cd"],
+    "improved_pred": ["aws", "terraform", "kubernetes", "ci/cd"],
+    "run1_score": 74,
+    "run2_score": 75
+  },
+  {
+    "id": "r5",
+    "text": "Java, Spring Boot, MySQL, Redis, Kafka",
+    "expected_skills": ["java", "spring boot", "mysql", "redis", "kafka"],
+    "baseline_pred": ["java", "spring boot", "mysql", "redis", "kafka", "docker"],
+    "improved_pred": ["java", "spring boot", "mysql", "redis", "kafka"],
+    "run1_score": 88,
+    "run2_score": 88
+  },
+  {
+    "id": "r6",
+    "text": "SQL, Power BI, Tableau, ETL pipelines",
+    "expected_skills": ["sql", "power bi", "tableau", "etl"],
+    "baseline_pred": ["sql", "power bi", "tableau"],
+    "improved_pred": ["sql", "power bi", "tableau", "etl"],
+    "run1_score": 80,
+    "run2_score": 81
+  },
+  {
+    "id": "r7",
+    "text": "Go, gRPC, Linux, Prometheus, Grafana",
+    "expected_skills": ["go", "grpc", "linux", "prometheus", "grafana"],
+    "baseline_pred": ["go", "grpc", "linux", "prometheus"],
+    "improved_pred": ["go", "grpc", "linux", "prometheus", "grafana"],
+    "run1_score": 86,
+    "run2_score": 86
+  },
+  {
+    "id": "r8",
+    "text": "Node.js, Express, MongoDB, Git, Jest",
+    "expected_skills": ["nodejs", "express", "mongodb", "git", "jest"],
+    "baseline_pred": ["nodejs", "express", "mongodb", "git"],
+    "improved_pred": ["nodejs", "express", "mongodb", "git", "jest"],
+    "run1_score": 79,
+    "run2_score": 80
+  }
+]

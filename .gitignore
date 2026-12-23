@@ -1,0 +1,6 @@
+﻿.env
+task_1_analyzer_api/.env
+.coverage
+.pytest_cache/
+__pycache__/
+*.pyc
